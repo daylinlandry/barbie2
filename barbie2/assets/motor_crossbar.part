@@ -1,0 +1,14 @@
+{
+    "configuration": "default",
+    "documentId": "1e654e68762644ee6844b615",
+    "documentMicroversion": "603d505b4845f548d6ea3028",
+    "documentVersion": "48ca7da3adc7a8416d22d125",
+    "elementId": "8f23cbc9810f8f7a41948238",
+    "fullConfiguration": "default",
+    "id": "MiOOiWgvrS94Z82q4",
+    "isStandardContent": false,
+    "name": "Motor Crossbar <1>",
+    "partId": "JKD",
+    "suppressed": false,
+    "type": "Part"
+}

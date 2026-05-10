@@ -1,0 +1,13 @@
+{
+    "configuration": "default",
+    "documentId": "cf37fa84de424120f60b6032",
+    "documentMicroversion": "69e172c6bfdef1ee85fd6be2",
+    "elementId": "35dee97b6d387404ef2c521b",
+    "fullConfiguration": "default",
+    "id": "MOKlLR0uCBMxcbp4W",
+    "isStandardContent": false,
+    "name": "Electrical Box <1>",
+    "partId": "JHD",
+    "suppressed": false,
+    "type": "Part"
+}

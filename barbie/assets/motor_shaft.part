@@ -1,0 +1,14 @@
+{
+    "configuration": "default",
+    "documentId": "1e654e68762644ee6844b615",
+    "documentMicroversion": "a743eca4d9625f212cf77b3f",
+    "documentVersion": "dd2c6835737d6c90899592e1",
+    "elementId": "287ee6e25f80810e6be243b8",
+    "fullConfiguration": "default",
+    "id": "MAEhotbu5hZqx1jix",
+    "isStandardContent": false,
+    "name": "Motor Shaft <1>",
+    "partId": "JHD",
+    "suppressed": false,
+    "type": "Part"
+}

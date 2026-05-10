@@ -1,0 +1,17 @@
+<mujoco model="barbie_single">
+
+  <compiler angle="degree" meshdir="meshes/robot/barbie (1)"/>
+
+  <option gravity="0 0 -9.81"/>
+
+  <asset>
+    <mesh name="barbie_mesh" file="barbie.obj" scale="1 1 1"/>
+  </asset>
+
+  <worldbody>
+    <body name="barbie_robot" pos="0 0 1">
+      <geom type="mesh" mesh="barbie_mesh" rgba="0.8 0.8 0.8 1"/>
+    </body>
+  </worldbody>
+
+</mujoco>

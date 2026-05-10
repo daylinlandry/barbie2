@@ -1,0 +1,14 @@
+{
+    "configuration": "default",
+    "documentId": "1e654e68762644ee6844b615",
+    "documentMicroversion": "75cbacfda1ffebae8b410e5f",
+    "documentVersion": "606d74dfa989f508bc4fad68",
+    "elementId": "e3730c1263ff3e67758b9d3c",
+    "fullConfiguration": "default",
+    "id": "IVC1yRExEfJxpB61t",
+    "isStandardContent": false,
+    "name": "Front Stiffener Riser Bracket <1>",
+    "partId": "JFD",
+    "suppressed": false,
+    "type": "Part"
+}

@@ -1,0 +1,14 @@
+{
+    "configuration": "default",
+    "documentId": "6eed73a7ee7c2228ad60d3e8",
+    "documentMicroversion": "1d6b241f9380da94cb65e974",
+    "documentVersion": "db79ca4f38e23f6d1ab06d8b",
+    "elementId": "7953f8a19ab29b2a03c5cd7b",
+    "fullConfiguration": "default",
+    "id": "MZKAVncY94nUYqX8G",
+    "isStandardContent": false,
+    "name": "Output Gear <1>",
+    "partId": "JID",
+    "suppressed": false,
+    "type": "Part"
+}
